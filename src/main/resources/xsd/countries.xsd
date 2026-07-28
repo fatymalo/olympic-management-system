@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://olympic.management.com/soap"
+           xmlns:tns="http://olympic.management.com/soap"
+           elementFormDefault="qualified">
+
+    <!-- Type Country -->
+    <xs:complexType name="Country">
+        <xs:sequence>
+            <xs:element name="id" type="xs:long"/>
+            <xs:element name="name" type="xs:string"/>
+            <xs:element name="code" type="xs:string"/>
+            <xs:element name="continent" type="xs:string"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- Requête -->
+    <xs:element name="getCountriesRequest">
+        <xs:complexType/>
+    </xs:element>
+
+    <!-- Réponse -->
+    <xs:element name="getCountriesResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="country"
+                            type="tns:Country"
+                            minOccurs="0"
+                            maxOccurs="unbounded"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+
+    <!-- ===================== -->
+    <!-- Type Athlete -->
+    <!-- ===================== -->
+
+    <xs:complexType name="Athlete">
+        <xs:sequence>
+            <xs:element name="id" type="xs:long"/>
+            <xs:element name="firstName" type="xs:string"/>
+            <xs:element name="lastName" type="xs:string"/>
+            <xs:element name="gender" type="xs:string"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- Requête -->
+
+    <xs:element name="getAthletesRequest">
+        <xs:complexType/>
+    </xs:element>
+
+    <!-- Réponse -->
+
+    <xs:element name="getAthletesResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element
+                        name="athlete"
+                        type="tns:Athlete"
+                        minOccurs="0"
+                        maxOccurs="unbounded"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+
+
+    <!-- ===================== -->
+    <!-- Type Result -->
+    <!-- ===================== -->
+
+    <xs:complexType name="Result">
+        <xs:sequence>
+            <xs:element name="id" type="xs:long"/>
+            <xs:element name="rank" type="xs:int"/>
+            <xs:element name="performance" type="xs:double"/>
+            <xs:element name="medal" type="xs:string"/>
+            <xs:element name="athlete" type="xs:string"/>
+            <xs:element name="event" type="xs:string"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- Requête -->
+
+    <xs:element name="getResultsRequest">
+        <xs:complexType/>
+    </xs:element>
+
+    <!-- Réponse -->
+
+    <xs:element name="getResultsResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element
+                        name="result"
+                        type="tns:Result"
+                        minOccurs="0"
+                        maxOccurs="unbounded"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+
+    <!-- ===================== -->
+    <!-- Type MedalTable -->
+    <!-- ===================== -->
+
+    <xs:complexType name="MedalTable">
+        <xs:sequence>
+            <xs:element name="country" type="xs:string"/>
+            <xs:element name="gold" type="xs:int"/>
+            <xs:element name="silver" type="xs:int"/>
+            <xs:element name="bronze" type="xs:int"/>
+            <xs:element name="total" type="xs:int"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:element name="getMedalTableRequest">
+        <xs:complexType/>
+    </xs:element>
+
+    <xs:element name="getMedalTableResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element
+                        name="medalTable"
+                        type="tns:MedalTable"
+                        minOccurs="0"
+                        maxOccurs="unbounded"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+
+</xs:schema>

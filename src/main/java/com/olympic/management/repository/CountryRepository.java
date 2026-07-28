@@ -1,0 +1,11 @@
+package com.olympic.management.repository;
+
+import com.olympic.management.entity.Country;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+
+public interface CountryRepository extends JpaRepository<Country, Long> {
+
+
+
+}
