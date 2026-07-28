@@ -56,6 +56,37 @@ SOAP Endpoint
 
 ---
 
+# 📸 Captures d'écran
+
+## Swagger
+
+![Swagger](Capture/swagger.png)
+
+---
+
+## SOAP
+
+![SOAP](Capture/soap.png)
+
+---
+
+## Dashboard
+
+![Dashboard](Capture/dashboard.png)
+
+---
+
+## Tableau des Schema
+
+![Schema](Capture/schema.png)
+
+---
+
+## Collection Postman
+
+![Postman](Capture/postman.png)
+
+
 ## 📖 Documentation REST
 
 Swagger :
